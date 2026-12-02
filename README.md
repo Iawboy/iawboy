@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://files.catbox.moe/c7togm.gif" alt="sammycute" width="400">
-  <br>
+  <a href="https://youtu.be/xvFZjo5PgG0">CLICK to meet Father in the flesh!</a>
+</p>
